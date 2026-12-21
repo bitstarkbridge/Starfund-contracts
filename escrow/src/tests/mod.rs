@@ -46,9 +46,10 @@ pub use test_utils::{
 // Focused test tree for escrow behavior. Shared helpers live here so feature
 // modules stay assertion-focused and each test still owns a fresh Env.
 // The broader regression tree is stale relative to the current contract API and
-// not part of the active dispute-lifecycle validation. Keep only the focused
-// dispute-release coverage enabled for the canonical repair path.
+// not part of the active close/dispute lifecycle validation. Keep the focused
+// close and dispute-release coverage enabled for the canonical repair path.
 mod dispute_release;
+mod close_escrow_tests;
 mod allowlist_compaction_tests;
 mod claim_rollback_tests;
 
